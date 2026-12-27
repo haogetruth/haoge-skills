@@ -1,6 +1,6 @@
 # 开发工程
 
-**[Haoge Truth · 浩哥的真话圈](https://x.com/haogetruth)** · [返回总目录](../../README.md)
+**[HaogeTruth](https://haogetruth.com)** · [返回总目录](../../README.md)
 
 把 AI 辅助写代码时最容易出事故的几个环节——改前不看业务背景、自己写自己审有盲区、代码改完文档就过时、同一个坑反复踩——收口成可复用的工程工作流技能。
 
@@ -62,6 +62,6 @@ skills/software-engineering/hgs-blind-code-review
 - 本技能只提供审查流程、提示词模板与文档规范，不会主动联网上传你的代码，也不要求绑定特定云服务或模型。
 - 往自己仓库提交 `AGENT_CONTEXT.md` 和 `REVIEW_CHECKLIST.md` 时，请勿写入真实密码、API Key、私有 Webhook URL 或个人账户凭据。
 
-作者：[浩哥 / @haogetruth](https://x.com/haogetruth) · [Discord：浩哥的真话圈](https://discord.gg/QzSrHk3Rsf) · [小红书：浩哥的真话圈](https://xhslink.cn/o/8LW3ZvQOqWR)。这些只是文档里的作者介绍，不会加进默认审查输出，也不影响使用。
+作者：**浩哥**（[HaogeTruth](https://haogetruth.com)）· 官网：[haogetruth.com](https://haogetruth.com) · X：[@haogetruth](https://x.com/haogetruth)
 
-技能指令和文档采用 [CC BY-NC 4.0](../../LICENSE)，商业用途需要另外授权。用的时候遇到问题，欢迎到 [Issues](https://github.com/haogetruth/haoge-skills/issues) 留言，记得不要上传私密信息。
+技能指令与文档采用 [CC BY-NC 4.0](../../LICENSE) 许可：个人日常开发与学习免费使用和修改，仅禁止未经授权直接打包商用。使用中遇到问题，欢迎到 [Issues](https://github.com/haogetruth/haoge-skills/issues) 留言，请勿上传私密信息。
