@@ -1,6 +1,6 @@
 # 研究分析
 
-**[Haoge Truth · 浩哥的真话圈](https://x.com/haogetruth)** · [返回总目录](../../README.md)
+**[HaogeTruth](https://haogetruth.com)** · [返回总目录](../../README.md)
 
 从一个想研究的公司或行业出发，让 AI 查资料、做比较，再把证据和判断整理成报告。下面是一份行业研究 HTML 报告的样子。
 
@@ -82,6 +82,6 @@ Codex 的 skill-installer 可使用：
 
 报告用来辅助学习和研究，不是个性化交易建议。公开反馈时，用脱敏片段说明问题就好，不要上传私人持仓、账号或未公开资料。
 
-作者：[浩哥 / @haogetruth](https://x.com/haogetruth) · [Discord：浩哥的真话圈](https://discord.gg/QzSrHk3Rsf) · [小红书：浩哥的真话圈](https://xhslink.cn/o/8LW3ZvQOqWR)。这些只是文档里的作者介绍和交流渠道，不会自动收到你的报告。
+作者：**浩哥**（[HaogeTruth](https://haogetruth.com)）· 官网：[haogetruth.com](https://haogetruth.com) · X：[@haogetruth](https://x.com/haogetruth)
 
-技能指令和文档采用 [CC BY-NC 4.0](../../LICENSE)，商业用途需要另外授权。这个许可不包含第三方材料的版权，也不强制生成的报告保留署名。用的时候遇到问题，欢迎到 [Issues](https://github.com/haogetruth/haoge-skills/issues) 留言。
+技能指令与文档采用 [CC BY-NC 4.0](../../LICENSE) 许可：个人日常研究与学习免费使用和修改，仅禁止未经授权直接打包商用。许可不包含第三方材料的版权，也不强制生成的报告保留署名。使用中遇到问题，欢迎到 [Issues](https://github.com/haogetruth/haoge-skills/issues) 留言。

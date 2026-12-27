@@ -1,6 +1,6 @@
 # haoge-skills
 
-**[Haoge Truth · 浩哥的真话圈](https://x.com/haogetruth)**
+**[HaogeTruth](https://haogetruth.com)**
 
 [许可：CC BY-NC 4.0](LICENSE)
 
@@ -86,18 +86,18 @@ Codex 使用 skill-installer 时，提供仓库地址与具体路径，例如：
 
 想贡献新技能，可以在对应分类下新建独立目录，入口文件用 `SKILL.md`，同时更新总 README、分类 README 和 `.gitignore` 白名单。不要把私人数据、敏感配置或生成的报告一起提交。
 
-## 作者与支持
+## 作者与入口
 
-作者：**[浩哥 / Haoge Truth](https://x.com/haogetruth)** · [X：@haogetruth](https://x.com/haogetruth) · [小红书：浩哥的真话圈](https://xhslink.cn/o/8LW3ZvQOqWR)
+作者：**浩哥**（**[HaogeTruth](https://haogetruth.com)**）
 
-想交流 AI 应用工作流、工程实践与深度研究，可以来 [Discord：浩哥的真话圈](https://discord.gg/QzSrHk3Rsf)。
+- **官方网站**：[haogetruth.com](https://haogetruth.com)
+- **X**：[@haogetruth](https://x.com/haogetruth)
+- **问题与建议**：[GitHub Issues](https://github.com/haogetruth/haoge-skills/issues)
 
-![浩哥的真话圈 Discord 社群二维码](docs/hgs-discord-community-qr.png)
-
-不关注、不进群，也能照常使用。你用自己的 AI 和材料就好，不需要把账号、密码或 API Key 发给我，也不会自动把任何内容发送到这些平台。商业授权可以通过 [X](https://x.com/haogetruth) 联系我。
+直接拿去配合你自己的 AI 工具即可，不需要提供任何账号、密码或 API Key，也不会自动把内容发送到外部平台。
 
 ## 许可证
 
-技能指令和文档采用 [CC BY-NC 4.0](LICENSE)。在许可允许的非商业用途下，可以使用、修改和分享。对外分享原文或改编版时，请注明 Haoge Truth / 浩哥的真话圈与项目来源，附上许可链接；有修改就说明修改，不要暗示作者为改编内容背书。商业用途需要另外授权。
+本仓库的技能指令与文档采用 [CC BY-NC 4.0](LICENSE) 许可：个人日常开发、研究与学习免费使用和修改；对外分享原文或改编版请注明 **HaogeTruth** 与本仓库来源。仅禁止未经授权将本技能直接打包用于商业售卖，商业授权请通过 [haogetruth.com](https://haogetruth.com) 或 [X (@haogetruth)](https://x.com/haogetruth) 联系。
 
-完整条件以 [Creative Commons 许可正文](https://creativecommons.org/licenses/by-nc/4.0/legalcode) 为准。这个许可不包含第三方材料的版权，也不要求每份生成结果都带品牌。这里是带非商业限制的公开分享，不是允许自由商用的软件开源许可。
+完整条款以 [Creative Commons 许可正文](https://creativecommons.org/licenses/by-nc/4.0/legalcode) 为准；许可不包含第三方材料的版权，也不强制每份生成结果保留署名。

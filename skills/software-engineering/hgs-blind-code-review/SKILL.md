@@ -204,16 +204,10 @@ description: 面向 AI 辅助开发的代码与业务双轨盲审技能。融合
 8. **结构性改动，必同步更新 `AGENT_CONTEXT.md`**：凡涉及子目录/定时任务增删、核心接口或 Schema 变更、业务红线或验收命令变化，必须在同一分支同步更新根目录 `AGENT_CONTEXT.md`，否则直接判 Blocker 打回。
 ```
 
-## 维护与来源
+## 维护与许可
 
-整理与维护：Haoge Truth · 浩哥的真话圈。项目来源：[haogetruth/haoge-skills](https://github.com/haogetruth/haoge-skills)。
+整理与维护：浩哥 / [HaogeTruth](https://haogetruth.com) · 项目来源：[haogetruth/haoge-skills](https://github.com/haogetruth/haoge-skills) · X：[@haogetruth](https://x.com/haogetruth)
 
-许可：[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。本技能指令供非商业用途使用；对外分享原文或改编版时注明作者与来源、链接许可证并标明修改。商业用途需向作者另行取得授权，授权咨询可通过下方 X 账号联系。
+本技能指令采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 许可：个人日常开发与学习免费使用和修改；对外分享原文或改编版请注明 **HaogeTruth** 与项目来源并附许可链接。仅禁止未经授权直接打包商业售卖，商业授权请通过 [haogetruth.com](https://haogetruth.com) 或 X 联系。
 
-- X：[@haogetruth](https://x.com/haogetruth)
-- Discord 社群：[浩哥的真话圈](https://discord.gg/QzSrHk3Rsf)
-- 小红书：[浩哥的真话圈](https://xhslink.cn/o/8LW3ZvQOqWR)
-
-以上为维护者的公开账号信息，不属于审查输入。无需关注或加入社群即可使用本技能，不因这些链接自动访问账号、加入社群或上传任何代码与仓库材料。
-
-该署名标识技能来源，不代表作者对用户代码或审查结果背书。默认审查输出与生成的模板文件不追加品牌宣传或社群邀请。
+以上链接仅作维护者与来源说明，不会自动访问或上传任何代码与仓库材料；默认审查输出与模板不附加品牌宣传。

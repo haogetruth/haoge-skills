@@ -434,12 +434,8 @@ HTML 默认仅在来源和免责声明之后放一行低调的 `Powered by @haog
 
 ## 维护与许可
 
-整理与维护：[浩哥 / Haoge Truth · 浩哥的真话圈](https://x.com/haogetruth)。项目：[haoge-skills](https://github.com/haogetruth/haoge-skills)。
+整理与维护：浩哥 / [HaogeTruth](https://haogetruth.com) · 项目来源：[haogetruth/haoge-skills](https://github.com/haogetruth/haoge-skills) · X：[@haogetruth](https://x.com/haogetruth)
 
-- X：[@haogetruth](https://x.com/haogetruth)
-- Discord 社群：[浩哥的真话圈](https://discord.gg/QzSrHk3Rsf)
-- 小红书：[浩哥的真话圈](https://xhslink.cn/o/8LW3ZvQOqWR)
+本技能指令采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 许可：个人日常研究与学习免费使用和修改；对外分享原文或改编版请注明 **HaogeTruth** 与项目来源并附许可链接。仅禁止未经授权直接打包商业售卖，商业授权请通过 [haogetruth.com](https://haogetruth.com) 或 X 联系。许可不包含第三方资料版权，也不强制每份生成报告保留品牌。
 
-技能指令和文档采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)，在许可允许的非商业用途下使用、修改与分享；分享原文或改编版时注明作者、项目来源与许可，说明修改，不暗示作者背书。商业用途需要另行授权。许可不包含第三方资料版权，也不强制每份生成报告保留品牌。
-
-无需关注或加入社群即可使用。社交链接只介绍维护者，不是研究证据或报告自动发送目标。
+以上链接仅作维护者与来源说明，不是研究证据，也不会自动发送你的报告。
