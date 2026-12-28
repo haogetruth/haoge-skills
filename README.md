@@ -57,7 +57,7 @@
 ## 下载与安装
 
 - **只试一个**：打开上面的技能文件，直接下载 `SKILL.md`。
-- **长期安装一个**：可直接用工具指向技能路径安装，或前往 [最新下载页](https://github.com/haogetruth/haoge-skills/releases/latest) 获取已打包发布的独立 ZIP（刚新增尚未打 Release 包的技能，请直接下载 `SKILL.md` 或使用 `git clone` / `skill-installer`）。
+- **长期安装一个**：前往 [最新下载页](https://github.com/haogetruth/haoge-skills/releases/latest) 获取对应技能的独立 ZIP（内含 `SKILL.md` 与 `LICENSE`），或直接用工具指向技能路径安装。
 - **一次下载全部文件**：首页 `Code > Download ZIP`，或 `git clone https://github.com/haogetruth/haoge-skills.git`。
 
 GitHub 自动提供的 `Source code` 是整个仓库，不是单个技能安装包。平时看用法，就看首页和分类 README。
