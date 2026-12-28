@@ -43,9 +43,11 @@
 2. 把内置的 `REVIEW_CHECKLIST.md` 起步清单落盘到仓库或团队公共配置目录；
 3. 以后每次准备合入 `main` 前，调用 `hgs-blind-code-review` 跑完 4 层盲审，再合并推送。
 
-## 安装路径
+## 下载与安装
 
-支持技能安装的工具，可以直接指向下面路径：
+到 [最新下载页](https://github.com/haogetruth/haoge-skills/releases/latest) 下载独立 ZIP（`hgs-blind-code-review`），内含同名技能目录、`SKILL.md` 和 `LICENSE`，按你用的工具导入即可。
+
+支持技能安装的工具，也可以直接指向下面路径：
 
 ```text
 skills/software-engineering/hgs-blind-code-review
